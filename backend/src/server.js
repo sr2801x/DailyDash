@@ -17,7 +17,25 @@ const subscriptionPaymentsRoutes = require('./routes/subscriptionPaymentsRoutes'
 const app = express();
 
 // Middleware
-app.use(cors());
+const allowedOrigins = [
+  "https://dailydash-1-zihs.onrender.com"
+];
+
+app.use(cors({
+  origin: function (origin, callback) {
+    // allow requests with no origin (like Postman, mobile apps)
+    if (!origin) return callback(null, true);
+
+    if (allowedOrigins.includes(origin)) {
+      callback(null, true);
+    } else {
+      callback(new Error("Not allowed by CORS"));
+    }
+  },
+  methods: ["GET", "POST", "PUT", "DELETE", "OPTIONS"],
+  credentials: true
+}));
+
 
 // Stripe webhook must use raw body parser, so register it before express.json()
 app.use('/api/subscription-payments/webhook', subscriptionPaymentsRoutes);
