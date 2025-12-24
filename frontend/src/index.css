@@ -1,0 +1,73 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu',
+    'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.line-clamp-2 {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* Hero slider styles */
+.hero-slide {
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  will-change: opacity;
+}
+
+/* small accessibility focus outline for dot buttons */
+.hero-dots-button:focus {
+  outline: 2px solid rgba(255,255,255,0.9);
+  outline-offset: 2px;
+}
+
+/* Arrow button focus */
+.hero-arrow:focus {
+  outline: 2px solid rgba(255,106,0,0.95);
+  outline-offset: 2px;
+}
+
+/* Improved hero visuals */
+.hero-slide .hero-content h1 {
+  text-shadow: 0 6px 18px rgba(0,0,0,0.35);
+}
+
+.hero-slide .hero-content p {
+  text-shadow: 0 3px 10px rgba(0,0,0,0.25);
+}
+
+.hero-cta {
+  background: rgba(255,255,255,0.95);
+  color: #111827;
+  box-shadow: 0 8px 22px rgba(17, 24, 39, 0.18);
+}
+
+/* dairy overlay image */
+.hero-overlay-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.14;
+  pointer-events: none;
+}

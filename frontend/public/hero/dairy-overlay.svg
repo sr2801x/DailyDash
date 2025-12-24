@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="800" viewBox="0 0 1400 800">
+  <defs>
+    <filter id="f" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="8" />
++    </filter>
+  </defs>
+  <g fill="white" opacity="0.12">
+    <ellipse cx="300" cy="200" rx="12" ry="18" />
+    <ellipse cx="340" cy="240" rx="8" ry="12" />
+    <ellipse cx="420" cy="180" rx="10" ry="14" />
+    <ellipse cx="700" cy="260" rx="14" ry="20" />
+    <ellipse cx="980" cy="220" rx="9" ry="13" />
+    <ellipse cx="1100" cy="260" rx="11" ry="16" />
+    <ellipse cx="1240" cy="190" rx="8" ry="12" />
+  </g>
+</svg>
